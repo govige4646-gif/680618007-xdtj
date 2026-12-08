@@ -1,0 +1,65 @@
+<Places><List>
+
+	<Place Name="Place_JSHEVEJ" Parent="Place_Level2Base">
+		<Location X="550" Y="725"/>
+		<Icon>Spr/Zxrd.png</Icon>
+		<Flipping>1</Flipping>
+		<DisplayName>神泉</DisplayName>
+		<Desc>西边的一处泉水，据说上古时期有神道圆满境修行者在此地强夺宝藏，触发守护法阵陨落，宝藏再待有缘人寻得。</Desc>
+		<UnLocked>1</UnLocked>
+		<FightMap>
+			<Name>Place_KunLun1_Platform_DengXian</Name>
+			<Class>Place_KunLun1_Platform_DengXian</Class>
+			<Biome></Biome>
+			<Snow>0</Snow>
+			<Weather>DimCave</Weather>
+			<PowerLevel>20</PowerLevel>
+		</FightMap>
+		<Events>
+			<li Name="Find" Rate="1"/>
+		</Events>
+		<Produce>
+			<li>
+				<ThingDef>Item_God_Guard1</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_God_Guard2</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_God_Guard3</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_GodPractice_MiJuan</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_SpringBox</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>FengShuiItem_YinZhang1</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_XianBone</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_XianBoneBall</ThingDef>
+				<Count>1</Count>
+				<Rate>0.1</Rate>
+			</li>
+		</Produce>
+	</Place>
+	
+</List></Places>
